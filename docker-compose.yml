@@ -1,0 +1,11 @@
+services:
+  builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rob-run-helper-builder
+    container_name: rob-run-helper-builder
+    platform: linux/amd64
+    volumes:
+      - ./dist:/src/dist
+
